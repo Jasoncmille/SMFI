@@ -1,7 +1,8 @@
+require('dotenv').config();
 const express = require('express');
 const path = require('path');
 const app = express();
-const PORT = process.env.PORT || 3001;
+const PORT = process.env.PORT || 3000;
 
 // --- MIDDLEWARE ---
 app.use(express.json());
@@ -19,7 +20,7 @@ app.use((req, res, next) => {
 
 // Routes
 app.get('/', (req, res) => {
-    res.sendFile(path.join(__dirname, 'start.html'));
+    res.sendFile(path.join(__dirname, 'index.html'));
 });
 
 // API for prayer requests
