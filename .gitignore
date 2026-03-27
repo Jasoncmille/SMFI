@@ -1,0 +1,20 @@
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Project backups
+*.backup
+
+# Build/Log files
+npm-debug.log*
+yarn-error.log*
+
+# Dependencies
+node_modules/
+
+# Sensitive files
+.env
+.env.local
+
+# Large Media
+images/testimonies/wellington_testimony.mp4
